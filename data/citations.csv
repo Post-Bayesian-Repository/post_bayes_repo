@@ -252,15 +252,6 @@ User-friendly introduction to PAC-Bayes bounds,Calibrating general posterior cre
 User-friendly introduction to PAC-Bayes bounds,Concentration of tempered posteriors and of their variational approximations,openalex; crossref; arxiv-html
 User-friendly introduction to PAC-Bayes bounds,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
 User-friendly introduction to PAC-Bayes bounds,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,openalex; arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,MMD-Bayes: Robust Bayesian estimation via maximum mean discrepancy,arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,A rigorous link between deep ensembles and (variational) Bayesian methods,arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Generalized Bayesian inference for discrete intractable likelihood,openalex; arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Predictively oriented posteriors,openalex; arxiv-html
-A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Predictive variational inference: Learn the predictively optimal posterior distribution,arxiv-html
 Bayesian Quantile Estimation and Regression with Martingale Posteriors,A general framework for updating belief distributions,openalex; crossref; arxiv-html
 Bayesian Quantile Estimation and Regression with Martingale Posteriors,On recursive Bayesian predictive distributions,openalex; crossref; arxiv-html
 Bayesian Quantile Estimation and Regression with Martingale Posteriors,Scalable nonparametric sampling from multimodal posteriors with the posterior bootstrap,openalex; arxiv-html
@@ -276,6 +267,15 @@ Conjugate Generalized Bayesian Inference for Discrete Doubly Intractable Problem
 Conjugate Generalized Bayesian Inference for Discrete Doubly Intractable Problems,"Asymptotic normality, concentration, and coverage of generalized posteriors",openalex
 Conjugate Generalized Bayesian Inference for Discrete Doubly Intractable Problems,General Bayesian loss function selection and the use of improper models,openalex
 Conjugate Generalized Bayesian Inference for Discrete Doubly Intractable Problems,Robust generalised Bayesian inference for intractable likelihoods,openalex
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,A general framework for updating belief distributions,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,A comparison of learning rate selection methods in generalized Bayesian inference,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Prediction-Centric Uncertainty Quantification via MMD,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Predictively oriented posteriors,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
+Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
 Moment Martingale Posteriors for Semiparametric Predictive Bayes,Nonparametric learning from Bayesian models with randomized objective functions,openalex; arxiv-html
 Moment Martingale Posteriors for Semiparametric Predictive Bayes,On recursive Bayesian predictive distributions,openalex; arxiv-html
 Moment Martingale Posteriors for Semiparametric Predictive Bayes,Scalable nonparametric sampling from multimodal posteriors with the posterior bootstrap,openalex; arxiv-html
@@ -344,11 +344,12 @@ Predictively oriented posteriors,Exact sampling of Gibbs measures with estimated
 Predictively oriented posteriors,Outlier-robust Kalman filtering through generalised Bayes,arxiv-html
 Predictively oriented posteriors,Robust and conjugate Gaussian process regression,openalex; arxiv-html
 Predictively oriented posteriors,User-friendly introduction to PAC-Bayes bounds,openalex; arxiv-html
-Predictively oriented posteriors,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
+Predictively oriented posteriors,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 Predictively oriented posteriors,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 Predictively oriented posteriors,Predictive performance of power posteriors,openalex; arxiv-html
 Predictively oriented posteriors,Robust and conjugate spatio-temporal Gaussian processes,openalex; arxiv-html
 Predictively oriented posteriors,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
+Predictively oriented posteriors,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
 Robust and conjugate spatio-temporal Gaussian processes,A general framework for updating belief distributions,openalex; arxiv-html
 Robust and conjugate spatio-temporal Gaussian processes,Robust Bayes estimation using the density power divergence,openalex; arxiv-html
 Robust and conjugate spatio-temporal Gaussian processes,Principles of Bayesian inference using general divergence criteria,openalex; arxiv-html
@@ -372,11 +373,12 @@ An Unscented PrO Kalman Filter,"Asymptotic normality, concentration, and coverag
 An Unscented PrO Kalman Filter,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
 An Unscented PrO Kalman Filter,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,arxiv-html
 An Unscented PrO Kalman Filter,Outlier-robust Kalman filtering through generalised Bayes,arxiv-html
-An Unscented PrO Kalman Filter,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
+An Unscented PrO Kalman Filter,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 An Unscented PrO Kalman Filter,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 An Unscented PrO Kalman Filter,Predictively oriented posteriors,openalex; arxiv-html
 An Unscented PrO Kalman Filter,Predictive variational inference: Learn the predictively optimal posterior distribution,arxiv-html
 An Unscented PrO Kalman Filter,Predictively-Oriented Kalman Filtering,arxiv-html
+An Unscented PrO Kalman Filter,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
 Asymptotics for a class of parametric martingale posteriors,A general framework for updating belief distributions,openalex; crossref; arxiv-html
 Asymptotics for a class of parametric martingale posteriors,Assigning a value to a power likelihood in a general Bayesian model,openalex; crossref; arxiv-html
 Asymptotics for a class of parametric martingale posteriors,General Bayesian updating and the loss-likelihood bootstrap,openalex; crossref; arxiv-html
@@ -401,6 +403,15 @@ From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Fo
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,Calibrating general posterior credible regions,openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,General Bayesian updating and the loss-likelihood bootstrap,openalex
 From Drift to Coherence: Stabilizing Beliefs in LLMs,Martingale posterior distributions,openalex
+Improving the Optimisation Landscape for Particle Mixtures,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,Prediction-Centric Uncertainty Quantification via MMD,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,Predictively oriented posteriors,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,A Distributional Optimisation Perspective on Combining Models in Deep Learning,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,openalex; arxiv-html
+Improving the Optimisation Landscape for Particle Mixtures,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,A general framework for updating belief distributions,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Assigning a value to a power likelihood in a general Bayesian model,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,"Inconsistency of Bayesian inference for misspecified linear models, and a proposal for repairing it",openalex; arxiv-html
@@ -418,11 +429,12 @@ Markov chain Monte Carlo for predictively oriented posteriors,Generalized Bayesi
 Markov chain Monte Carlo for predictively oriented posteriors,Robust and scalable Bayesian online changepoint detection,arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Robust and conjugate Gaussian process regression,arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,User-friendly introduction to PAC-Bayes bounds,openalex; arxiv-html
-Markov chain Monte Carlo for predictively oriented posteriors,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
+Markov chain Monte Carlo for predictively oriented posteriors,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Predictive performance of power posteriors,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Predictively oriented posteriors,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
+Markov chain Monte Carlo for predictively oriented posteriors,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
 Martingale Posterior Cox Processes,On recursive Bayesian predictive distributions,openalex
 Martingale Posterior Cox Processes,Quasi-Bayes properties of a procedure for sequential learning in mixture models,openalex
 Martingale Posterior Cox Processes,Martingale posterior distributions,openalex
@@ -448,10 +460,11 @@ Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling 
 Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
 Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,"Asymptotic normality, concentration, and coverage of generalized posteriors",openalex; arxiv-html
 Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
-Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
+Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,Predictively oriented posteriors,openalex; arxiv-html
 Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,Predictive variational inference: Learn the predictively optimal posterior distribution,arxiv-html
+Overcoming Model Misspecification in Bayesian Inference of Molecular Signalling Networks,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
 Predictive variational inference: Learn the predictively optimal posterior distribution,A general framework for updating belief distributions,openalex
 Predictive variational inference: Learn the predictively optimal posterior distribution,"Inconsistency of Bayesian inference for misspecified linear models, and a proposal for repairing it",openalex
 Predictive variational inference: Learn the predictively optimal posterior distribution,Learning under model misspecification: Applications to variational and ensemble methods,openalex
@@ -462,6 +475,7 @@ Predictively Oriented Gaussian Process Posteriors,Principles of Bayesian inferen
 Predictively Oriented Gaussian Process Posteriors,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
 Predictively Oriented Gaussian Process Posteriors,Generalized variational inference in function spaces: Gaussian measures meet Bayesian deep learning,openalex; arxiv-html
 Predictively Oriented Gaussian Process Posteriors,Robust and conjugate Gaussian process regression,arxiv-html
+Predictively Oriented Gaussian Process Posteriors,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 Predictively Oriented Gaussian Process Posteriors,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 Predictively Oriented Gaussian Process Posteriors,Predictively oriented posteriors,openalex; arxiv-html
 Predictively Oriented Gaussian Process Posteriors,Robust and conjugate spatio-temporal Gaussian processes,arxiv-html
@@ -474,10 +488,23 @@ Predictively-Oriented Kalman Filtering,"Asymptotic normality, concentration, and
 Predictively-Oriented Kalman Filtering,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
 Predictively-Oriented Kalman Filtering,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,arxiv-html
 Predictively-Oriented Kalman Filtering,Outlier-robust Kalman filtering through generalised Bayes,arxiv-html
-Predictively-Oriented Kalman Filtering,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
+Predictively-Oriented Kalman Filtering,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 Predictively-Oriented Kalman Filtering,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 Predictively-Oriented Kalman Filtering,Predictively oriented posteriors,openalex; arxiv-html
 Predictively-Oriented Kalman Filtering,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
+Predictively-Oriented Kalman Filtering,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,A general framework for updating belief distributions,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Learning under model misspecification: Applications to variational and ensemble methods,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Outlier-robust Kalman filtering through generalised Bayes,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Predictively oriented posteriors,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,An Unscented PrO Kalman Filter,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Markov chain Monte Carlo for predictively oriented posteriors,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Predictive variational inference: Learn the predictively optimal posterior distribution,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,Predictively-Oriented Kalman Filtering,arxiv-html
+PrO Filtering via Kernel Mean Embedding Dynamics,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,arxiv-html
 Recursive moment updates for scalable Bayesian nonparametric regression,On recursive Bayesian predictive distributions,openalex
 Recursive moment updates for scalable Bayesian nonparametric regression,Quasi-Bayes properties of a procedure for sequential learning in mixture models,openalex
 Recursive moment updates for scalable Bayesian nonparametric regression,Martingale posterior distributions,openalex
@@ -502,6 +529,7 @@ Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,
 Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
 Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,"Direct Gibbs posterior inference on risk minimizers: construction, concentration, and calibration",openalex; arxiv-html
 Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,A rigorous link between deep ensembles and (variational) Bayesian methods,openalex; arxiv-html
+Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,openalex; arxiv-html
 Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,Predictively oriented posteriors,openalex; arxiv-html
 Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
 TabMGP: Martingale Posterior with TabPFN,A general framework for updating belief distributions,openalex; arxiv-html
@@ -517,3 +545,12 @@ TabMGP: Martingale Posterior with TabPFN,Statistical inference with exchangeabil
 TabMGP: Martingale Posterior with TabPFN,Bayesian Quantile Estimation and Regression with Martingale Posteriors,openalex; arxiv-html
 TabMGP: Martingale Posterior with TabPFN,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 TabMGP: Martingale Posterior with TabPFN,Asymptotics for a class of parametric martingale posteriors,openalex; arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,MMD-Bayes: Robust Bayesian estimation via maximum mean discrepancy,arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,A rigorous link between deep ensembles and (variational) Bayesian methods,arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Generalized Bayesian inference for discrete intractable likelihood,openalex; arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Predictively oriented posteriors,openalex; arxiv-html
+A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Predictive variational inference: Learn the predictively optimal posterior distribution,arxiv-html
