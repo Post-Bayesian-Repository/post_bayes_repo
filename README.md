@@ -10,7 +10,6 @@ The site is plain HTML/CSS/JS with no build step, served by GitHub Pages.
 ```
 index.html             Home: intro + searchable/sortable paper table (with a BibTeX button per paper)
 graph.html             Citation graph between the papers in the repository
-background.html        Overview of the main post-Bayesian families (math rendered with KaTeX)
 resources.html         Seminars, events, software
 about.html             Scope, tagging scheme, how to contribute
 data/papers.csv        The paper list (the only file you need to edit to add papers)
