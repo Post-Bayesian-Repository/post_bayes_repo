@@ -9,7 +9,7 @@ The site is plain HTML/CSS/JS with no build step, served by GitHub Pages.
 
 ```
 index.html             Home: intro + searchable/sortable paper table (with a BibTeX button per paper)
-graph.html             Citation graph between the papers in the repository
+graph.html             Citation graph between the papers, and a papers-per-year chart
 resources.html         Seminars, events, software
 about.html             Scope, tagging scheme, how to contribute
 data/papers.csv        The paper list (the only file you need to edit to add papers)
@@ -18,7 +18,7 @@ data/papers.bib        One BibTeX entry per paper (generated, hand-correctable)
 data/bibtex_checked.txt  Keys of BibTeX entries that have been checked by hand
 data/events.csv        Events shown on the homepage notice board
 scripts/               add_paper.py (add papers, validate the CSV), build_graph.py, build_bibtex.py
-assets/                style.css, common.js (shared loading/BibTeX), papers.js (table), graph.js (graph), img/
+assets/                style.css, common.js (shared loading/BibTeX), papers.js (table), graph.js (graph), years.js (papers-per-year chart), img/
 ```
 
 ## Adding papers

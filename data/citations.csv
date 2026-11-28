@@ -388,6 +388,12 @@ Bagged Martingale Posteriors: Calibrated Uncertainty Quantification for Predicti
 Bagged Martingale Posteriors: Calibrated Uncertainty Quantification for Predictive Resampling,Asymptotics for a class of parametric martingale posteriors,openalex
 Bagged Martingale Posteriors: Calibrated Uncertainty Quantification for Predictive Resampling,On the design distribution for predictive Bayesian regression,openalex
 Bagged Martingale Posteriors: Calibrated Uncertainty Quantification for Predictive Resampling,TabMGP: Martingale Posterior with TabPFN,openalex
+Bayesian Predictive Inference Beyond Martingales,On recursive Bayesian predictive distributions,openalex
+Bayesian Predictive Inference Beyond Martingales,Quasi-Bayes properties of a procedure for sequential learning in mixture models,openalex
+Bayesian Predictive Inference Beyond Martingales,Martingale posterior distributions,openalex
+Bayesian Predictive Inference Beyond Martingales,Prediction-based uncertainty quantification for exchangeable sequences,openalex
+Bayesian Predictive Inference Beyond Martingales,Statistical inference with exchangeability and martingales,openalex
+Bayesian Predictive Inference Beyond Martingales,Asymptotics for a class of parametric martingale posteriors,openalex
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,A general framework for updating belief distributions,openalex; crossref; arxiv-html
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Learning under model misspecification: Applications to variational and ensemble methods,openalex; crossref; arxiv-html
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,An optimization-centric view on Bayes' rule: Reviewing and generalizing variational inference,crossref; arxiv-html
@@ -397,12 +403,15 @@ Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gr
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Predictively oriented posteriors,openalex; crossref; arxiv-html
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; crossref; arxiv-html
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; crossref; arxiv-html
+Duality and Error for Predictively Oriented Inference,A general framework for updating belief distributions,openalex
+Duality and Error for Predictively Oriented Inference,Predictively oriented posteriors,openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,A general framework for updating belief distributions,openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,"Inconsistency of Bayesian inference for misspecified linear models, and a proposal for repairing it",openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,Principles of Bayesian inference using general divergence criteria,openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,Calibrating general posterior credible regions,openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,General Bayesian updating and the loss-likelihood bootstrap,openalex
 From Drift to Coherence: Stabilizing Beliefs in LLMs,Martingale posterior distributions,openalex
+From Drift to Coherence: Stabilizing Beliefs in LLMs,Bayesian Predictive Inference Beyond Martingales,openalex
 Improving the Optimisation Landscape for Particle Mixtures,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
 Improving the Optimisation Landscape for Particle Mixtures,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,openalex; arxiv-html
 Improving the Optimisation Landscape for Particle Mixtures,Prediction-Centric Uncertainty Quantification via MMD,openalex; arxiv-html
@@ -412,6 +421,11 @@ Improving the Optimisation Landscape for Particle Mixtures,Detecting Model Missp
 Improving the Optimisation Landscape for Particle Mixtures,Predictive variational inference: Learn the predictively optimal posterior distribution,openalex; arxiv-html
 Improving the Optimisation Landscape for Particle Mixtures,Soft Specialists: $α$-Rényi Ensembles for Uncertainty-Aware LLM Post-Training,openalex; arxiv-html
 Improving the Optimisation Landscape for Particle Mixtures,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,arxiv-html
+Limit theorems for almost conditionally identically distributed random variables,Quasi-Bayes properties of a procedure for sequential learning in mixture models,openalex
+Limit theorems for almost conditionally identically distributed random variables,Martingale posterior distributions,openalex
+Limit theorems for almost conditionally identically distributed random variables,Prediction-based uncertainty quantification for exchangeable sequences,openalex
+Limit theorems for almost conditionally identically distributed random variables,Statistical inference with exchangeability and martingales,openalex
+Limit theorems for almost conditionally identically distributed random variables,Asymptotics for a class of parametric martingale posteriors,openalex
 Markov chain Monte Carlo for predictively oriented posteriors,A general framework for updating belief distributions,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,Assigning a value to a power likelihood in a general Bayesian model,openalex; arxiv-html
 Markov chain Monte Carlo for predictively oriented posteriors,"Inconsistency of Bayesian inference for misspecified linear models, and a proposal for repairing it",openalex; arxiv-html
@@ -439,6 +453,7 @@ Martingale Posterior Cox Processes,On recursive Bayesian predictive distribution
 Martingale Posterior Cox Processes,Quasi-Bayes properties of a procedure for sequential learning in mixture models,openalex
 Martingale Posterior Cox Processes,Martingale posterior distributions,openalex
 Martingale Posterior Cox Processes,Bayesian Quantile Estimation and Regression with Martingale Posteriors,openalex
+Martingale Posterior Cox Processes,Bayesian Predictive Inference Beyond Martingales,openalex
 On the asymptotic behaviour of α-divergence generalized posteriors,A general framework for updating belief distributions,openalex
 On the asymptotic behaviour of α-divergence generalized posteriors,PAC-Bayesian theory meets Bayesian inference,openalex
 On the asymptotic behaviour of α-divergence generalized posteriors,Assigning a value to a power likelihood in a general Bayesian model,openalex
@@ -521,6 +536,11 @@ Recursive moment updates for scalable Bayesian nonparametric regression,Bayesian
 Recursive moment updates for scalable Bayesian nonparametric regression,Moment Martingale Posteriors for Semiparametric Predictive Bayes,openalex
 Recursive moment updates for scalable Bayesian nonparametric regression,On the design distribution for predictive Bayesian regression,openalex
 Recursive moment updates for scalable Bayesian nonparametric regression,Outlier-Robust Multi-Output Gaussian Processes,openalex
+Recursive moment updates for scalable Bayesian nonparametric regression,Recursive nonparametric predictive for a discrete regression model,openalex
+Recursive nonparametric predictive for a discrete regression model,On recursive Bayesian predictive distributions,openalex; crossref
+Recursive nonparametric predictive for a discrete regression model,Quasi-Bayes properties of a procedure for sequential learning in mixture models,openalex; crossref
+Recursive nonparametric predictive for a discrete regression model,Martingale posterior distributions,openalex; crossref
+Recursive nonparametric predictive for a discrete regression model,Asymptotics for a class of parametric martingale posteriors,openalex; crossref
 Robust Bayesian Optimisation with Unbounded Corruptions,A general framework for updating belief distributions,openalex
 Robust Bayesian Optimisation with Unbounded Corruptions,Robust Bayes estimation using the density power divergence,openalex
 Robust Bayesian Optimisation with Unbounded Corruptions,Robust Bayesian inference for simulator-based models via the MMD posterior bootstrap,openalex
@@ -554,6 +574,7 @@ TabMGP: Martingale Posterior with TabPFN,Statistical inference with exchangeabil
 TabMGP: Martingale Posterior with TabPFN,Bayesian Quantile Estimation and Regression with Martingale Posteriors,openalex; arxiv-html
 TabMGP: Martingale Posterior with TabPFN,Prediction-Centric Uncertainty Quantification via MMD,arxiv-html
 TabMGP: Martingale Posterior with TabPFN,Asymptotics for a class of parametric martingale posteriors,openalex; arxiv-html
+TabMGP: Martingale Posterior with TabPFN,Bayesian Predictive Inference Beyond Martingales,openalex; arxiv-html
 Thinned Mean Field Langevin Dynamics,Learning under model misspecification: Applications to variational and ensemble methods,openalex; arxiv-html
 Thinned Mean Field Langevin Dynamics,PACm-Bayes: Narrowing the empirical risk gap in the misspecified Bayesian regime,openalex; arxiv-html
 Thinned Mean Field Langevin Dynamics,A rigorous link between deep ensembles and (variational) Bayesian methods,openalex; arxiv-html

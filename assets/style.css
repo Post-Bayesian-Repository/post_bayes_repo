@@ -19,6 +19,7 @@
 
   --c-gb: #1f4eb6;  --c-gb-bg: #e3ebfb;
   --c-mp: #13795b;  --c-mp-bg: #e1f3ec;
+  --c-mp-mark: #2f9e77;  /* filled marks (graph, bar chart): separable from the PrO pink under colour blindness */
   --c-pro: #b02a5b; --c-pro-bg: #fae6ee;
   --c-pac: #a1550e; --c-pac-bg: #fcefe1;
 }
@@ -269,6 +270,25 @@ main.graph-page { max-width: 1320px; }
 .rel-list .dot { width: 8px; height: 8px; margin-right: 6px; vertical-align: 1px; }
 .graph-foot { font-size: .9rem; margin-top: 12px; }
 
+/* ---------- Papers per year (stacked bars) ---------- */
+.years { margin-top: 40px; }
+.years-legend { margin-bottom: 8px; }
+.years-legend .legend-chip { cursor: default; }
+.years-box { position: relative; max-width: 900px; }
+#years-chart { display: block; width: 100%; height: auto; overflow: visible; }
+#years-chart .grid line { stroke: #eef0f2; }
+#years-chart .axis text { font-family: var(--font); font-size: 12px; fill: var(--fg-muted); }
+#years-chart .axis path, #years-chart .axis line { stroke: var(--border); }
+#years-chart .total { font-family: var(--font); font-size: 12px; fill: var(--fg); text-anchor: middle; }
+#years-chart .seg { stroke: var(--bg); stroke-width: 2px; }
+#years-chart .bar.dim .seg { opacity: .35; }
+#years-chart .hit { fill: transparent; cursor: default; }
+.years-table { margin-top: 12px; max-width: 900px; }
+.years-table summary { cursor: pointer; color: var(--link); font-size: .9rem; }
+.years-table table { margin-top: 8px; }
+.years-table td, .years-table th { text-align: right; }
+.years-table td:first-child, .years-table th:first-child { text-align: left; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 991px) {
   .intro { grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; }
@@ -285,7 +305,7 @@ main.graph-page { max-width: 1320px; }
   .intro { grid-template-columns: 1fr; gap: 0; }
   .intro-figure { margin: 8px 0; }
   .intro-figure img { aspect-ratio: auto; height: 140px; object-position: center 60%; }
-  .navbar .inner { padding: 8px 16px; gap: 0; }
+  .navbar .inner { padding: 8px 16px; gap: 0 16px; }
   .nav-links a:first-child { padding-left: 0; }
   h1 { font-size: 1.75rem; }
   [id] { scroll-margin-top: 108px; }  /* the navbar wraps onto two lines */

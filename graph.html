@@ -69,11 +69,28 @@
     </div>
 
     <p class="graph-foot muted" id="graph-foot"></p>
+
+    <section class="years" aria-labelledby="years-title">
+      <h2 id="years-title">Papers per Year</h2>
+      <p class="graph-lede">
+        Number of papers in the repository by year, split by topic. PAC-Bayes papers are not shown here.
+      </p>
+      <div id="years-legend" class="legend-items years-legend"></div>
+      <div class="years-box" id="years-box">
+        <svg id="years-chart" role="img" aria-labelledby="years-title"></svg>
+        <div class="graph-tip" id="years-tip" hidden></div>
+      </div>
+      <details class="years-table">
+        <summary>Show as a table</summary>
+        <div class="table-wrap"><table class="papers" id="years-table"></table></div>
+      </details>
+    </section>
   </main>
 
   <footer>Post-Bayesian Repository · maintained on <a href="https://github.com/Post-Bayesian-Repository/post_bayes_repo">GitHub</a></footer>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" crossorigin="anonymous"></script>
   <script src="assets/common.js"></script>
   <script src="assets/graph.js"></script>
+  <script src="assets/years.js"></script>
 </body>
 </html>

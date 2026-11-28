@@ -9,7 +9,8 @@
   const svg = d3.select("#graph");
   const box = $("graph-box"), tip = $("tip"), details = $("details"), msg = $("graph-msg");
   const css = getComputedStyle(document.documentElement);
-  const colour = (cls) => css.getPropertyValue("--c-" + (CLASS_STYLE[cls] || "gb")).trim() || "#888";
+  const colour = (cls) => { const k = CLASS_STYLE[cls] || "gb";
+    return (css.getPropertyValue("--c-" + k + "-mark") || css.getPropertyValue("--c-" + k)).trim() || "#888"; };
 
   let papers = [], links = [], selected = null, shown = new Set(CLASSES);
   let W = 800, H = 560, drawn = false;
@@ -75,8 +76,10 @@
     window.addEventListener("hashchange", fromHash);
 
     const linked = new Set(links.flatMap((l) => [l.source, l.target]));
+    const unlinked = papers.length - linked.size;
     $("graph-foot").innerHTML = `${papers.length} papers, ${links.length} citations between them` +
-      ` (${papers.length - linked.size} papers have none yet). Citations were found automatically with OpenAlex, Crossref and arXiv` +
+      (unlinked ? ` (${unlinked} paper${unlinked === 1 ? " has" : "s have"} none yet)` : "") +
+      `. Citations were found automatically with OpenAlex, Crossref and arXiv` +
       ` and may be incomplete; corrections to <code>data/citations.csv</code> are welcome on <a href="https://github.com/Post-Bayesian-Repository/post_bayes_repo">GitHub</a>.`;
 
     draw();
