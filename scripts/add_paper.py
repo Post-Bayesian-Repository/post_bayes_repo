@@ -251,6 +251,9 @@ def write_rows(rows):
         w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
         w.writeheader()
         w.writerows({k: r.get(k, "") for k in FIELDS} for r in rows)
+    # Keep the search-engine copy of the list in index.html in step with the CSV.
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "build_static.py")], check=False)
 
 
 def split_multi(s):

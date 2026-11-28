@@ -17,7 +17,8 @@ data/citations.csv     Citations between repository papers (generated, hand-corr
 data/papers.bib        One BibTeX entry per paper (generated, hand-correctable)
 data/bibtex_checked.txt  Keys of BibTeX entries that have been checked by hand
 data/events.csv        Events shown on the homepage notice board
-scripts/               add_paper.py (add papers, validate the CSV), build_graph.py, build_bibtex.py
+scripts/               add_paper.py (add papers, validate the CSV), build_graph.py, build_bibtex.py, build_static.py
+sitemap.xml            Page list for search engines
 assets/                style.css, common.js (shared loading/BibTeX), papers.js (table), graph.js (graph), years.js (papers-per-year chart), img/
 ```
 
@@ -114,6 +115,21 @@ checked**, compare it with the published version, fix `data/papers.bib` by hand 
 Both scripts have a `--check` mode (no network), run on GitHub together with `add_paper.py --check`: it reports
 `citations.csv` rows whose titles are not in `papers.csv`, duplicate BibTeX keys, checked keys that do not exist, and
 papers without a BibTeX entry (as a warning). If you edit a paper's title in `papers.csv`, update it in `citations.csv` too.
+
+### `scripts/build_static.py` (search engines)
+
+The table is drawn by JavaScript, so `index.html` also carries a plain-HTML copy of the paper list and schema.org
+structured data, for search engines. `add_paper.py` refreshes it automatically whenever it saves; after editing
+`data/papers.csv` by hand, run `python3 scripts/build_static.py`. Its `--check` mode runs on GitHub and fails if the copy is
+out of date.
+
+## Search engines
+
+Each page has a canonical URL, a description and link-preview tags, and `sitemap.xml` lists the pages. To get the site into
+Google, add it in [Google Search Console](https://search.google.com/search-console) as a **URL prefix** property for
+`https://post-bayesian-repository.github.io/post_bayes_repo/`, verify it (the HTML-tag method: add the
+`google-site-verification` meta tag to `index.html`), then submit `sitemap.xml` under **Sitemaps** and use **URL inspection →
+Request indexing** on the home page. If you add a page, add it to `sitemap.xml`.
 
 ## Homepage panels
 
