@@ -9,8 +9,11 @@
   const box = $("years-box"), svgEl = $("years-chart"), tip = $("years-tip");
   if (!box || !window.d3) return;
   const css = getComputedStyle(document.documentElement);
-  const colour = (t) => { const k = CLASS_STYLE[t];
-    return (css.getPropertyValue("--c-" + k + "-mark") || css.getPropertyValue("--c-" + k)).trim(); };
+  // Fallbacks keep the chart readable even if an older cached style.css is served without these variables.
+  const FALLBACK = { gb: "#1f4eb6", pro: "#b02a5b", mp: "#2f9e77" };
+  const cssVar = (n) => css.getPropertyValue(n).trim();
+  const colour = (t) => { const k = CLASS_STYLE[t]; return cssVar("--c-" + k + "-mark") || FALLBACK[k] || cssVar("--c-" + k); };
+  const INK = "#343a40", MUTED = "#636b72", GRID = "#eef0f2", FONT = "'Source Sans Pro', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif";
 
   let rows = [];
 
@@ -33,13 +36,16 @@
     const y = d3.scaleLinear().domain([0, yMax]).nice().range([H - m.bottom, m.top]);
 
     svg.append("g").attr("class", "grid").selectAll("line").data(y.ticks(5)).join("line")
-      .attr("x1", m.left).attr("x2", W - m.right).attr("y1", (d) => y(d)).attr("y2", (d) => y(d));
+      .attr("x1", m.left).attr("x2", W - m.right).attr("y1", (d) => y(d)).attr("y2", (d) => y(d)).attr("stroke", GRID);
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.left},0)`)
       .call(d3.axisLeft(y).ticks(5).tickFormat(d3.format("d")).tickSize(0).tickPadding(6))
-      .call((g) => g.select(".domain").remove());
+      .call((g) => g.select(".domain").remove())
+      .call(axisStyle);
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.bottom})`)
       .call(d3.axisBottom(x).tickSize(0).tickPadding(8)
-        .tickFormat((d) => (small && +d % 2 ? "" : d)));
+        .tickFormat((d) => (small && +d % 2 ? "" : d)))
+      .call(axisStyle)
+      .call((g) => g.select(".domain").attr("stroke", "#dee2e6"));
 
     const bars = svg.append("g").selectAll("g.bar").data(rows).join("g").attr("class", "bar");
     bars.each(function (r) {
@@ -50,13 +56,14 @@
         const y0 = y(acc), y1 = y(acc + r[t]);
         acc += r[t];
         const isTop = i === shown.length - 1;
-        g.append("path").attr("class", "seg").attr("fill", colour(t))
+        g.append("path").attr("class", "seg").attr("fill", colour(t)).attr("stroke", "#fff").attr("stroke-width", 2)
           .attr("d", isTop ? topRounded(x(r.year), y1, x.bandwidth(), y0 - y1, 4)
                            : `M${x(r.year)},${y0}V${y1}H${x(r.year) + x.bandwidth()}V${y0}Z`);
       });
-      if (r.total) g.append("text").attr("class", "total").attr("x", x(r.year) + x.bandwidth() / 2).attr("y", y(r.total) - 6).text(r.total);
+      if (r.total) g.append("text").attr("class", "total").attr("x", x(r.year) + x.bandwidth() / 2).attr("y", y(r.total) - 6)
+        .attr("text-anchor", "middle").attr("fill", INK).attr("font-family", FONT).attr("font-size", 12).text(r.total);
       // Hit target: the whole column, wider than the bar, so small bars are easy to hover.
-      g.append("rect").attr("class", "hit")
+      g.append("rect").attr("class", "hit").attr("fill", "transparent")
         .attr("x", x(r.year) - (x.step() - x.bandwidth()) / 2).attr("width", x.step())
         .attr("y", m.top).attr("height", H - m.top - m.bottom)
         .attr("tabindex", 0).attr("role", "img")
@@ -67,8 +74,12 @@
     });
   }
 
+  function axisStyle(g) {
+    g.selectAll("text").attr("fill", MUTED).attr("font-family", FONT).attr("font-size", 12);
+  }
+
   function show(e, r, bars) {
-    bars.classed("dim", (q) => q !== r);
+    bars.classed("dim", (q) => q !== r).selectAll(".seg").attr("opacity", function () { return d3.select(this.parentNode).classed("dim") ? 0.35 : 1; });
     tip.innerHTML = `<strong>${esc(r.year)}: ${r.total} paper${r.total === 1 ? "" : "s"}</strong>` +
       TOPICS.slice().reverse().filter((t) => r[t]).map((t) =>
         `<span><i class="dot" style="background:${colour(t)}"></i> ${esc(t)}: ${r[t]}</span>`).join("");
@@ -85,7 +96,7 @@
     tip.style.left = left + "px";
     tip.style.top = Math.max(0, cy - b.top - 10) + "px";
   }
-  function hide(bars) { bars.classed("dim", false); tip.hidden = true; }
+  function hide(bars) { bars.classed("dim", false).selectAll(".seg").attr("opacity", 1); tip.hidden = true; }
 
   function legend() {
     $("years-legend").innerHTML = TOPICS.slice().map((t) =>

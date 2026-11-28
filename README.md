@@ -120,8 +120,9 @@ papers without a BibTeX entry (as a warning). If you edit a paper's title in `pa
 
 The table is drawn by JavaScript, so `index.html` also carries a plain-HTML copy of the paper list and schema.org
 structured data, for search engines. `add_paper.py` refreshes it automatically whenever it saves; after editing
-`data/papers.csv` by hand, run `python3 scripts/build_static.py`. Its `--check` mode runs on GitHub and fails if the copy is
-out of date.
+`data/papers.csv` by hand, run `python3 scripts/build_static.py`. It also adds a content hash to every CSS/JS link
+(`style.css?v=1a2b3c4d`) so visitors never get a new script with a cached old stylesheet; **run it after editing anything in
+`assets/` too**. Its `--check` mode runs on GitHub and fails if either is out of date.
 
 ## Search engines
 

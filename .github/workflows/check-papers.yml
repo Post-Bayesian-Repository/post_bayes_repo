@@ -2,9 +2,9 @@ name: Check paper list
 
 on:
   push:
-    paths: ["data/**", "scripts/**"]
+    paths: ["data/**", "scripts/**", "assets/**", "*.html"]
   pull_request:
-    paths: ["data/**", "scripts/**"]
+    paths: ["data/**", "scripts/**", "assets/**", "*.html"]
 
 jobs:
   check:
@@ -17,3 +17,4 @@ jobs:
       - run: python3 scripts/add_paper.py --check
       - run: python3 scripts/build_graph.py --check
       - run: python3 scripts/build_bibtex.py --check
+      - run: python3 scripts/build_static.py --check

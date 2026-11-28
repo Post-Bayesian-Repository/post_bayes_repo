@@ -9,13 +9,17 @@ replaces the pre-filled rows as soon as it loads.
 It runs automatically whenever scripts/add_paper.py saves the CSV. Run it by hand after editing
 data/papers.csv directly:
 
-  python3 scripts/build_static.py          # rewrite the static list in index.html
-  python3 scripts/build_static.py --check  # fail if index.html is out of date (used on GitHub)
+  python3 scripts/build_static.py          # rewrite the static list in index.html and the ?v= asset links
+  python3 scripts/build_static.py --check  # fail if either is out of date (used on GitHub)
+
+It also adds a content hash to every local CSS/JS link (style.css?v=1a2b3c4d), so run it after editing
+anything in assets/ as well.
 
 Only the Python standard library is used.
 """
 import argparse
 import csv
+import hashlib
 import html
 import json
 import re
@@ -100,24 +104,46 @@ def render(page, papers):
     return page
 
 
+PAGES = ["index.html", "about.html", "resources.html", "graph.html"]
+
+
+def fingerprint_assets(page):
+    """Add ?v=<content hash> to local CSS/JS links, so browsers fetch a fresh copy after every change
+    (GitHub Pages lets browsers cache files for 10 minutes, which can pair a new script with an old stylesheet)."""
+    def sub(m):
+        f = ROOT / "assets" / m.group(1)
+        if not f.exists():
+            return m.group(0)
+        return f'assets/{m.group(1)}?v={hashlib.sha1(f.read_bytes()).hexdigest()[:8]}"'
+    return re.sub(r'assets/([\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]*)?"', sub, page)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--check", action="store_true", help="exit 1 if index.html is out of date")
     args = ap.parse_args()
     with open(CSV_PATH, encoding="utf-8", newline="") as f:
         papers = [r for r in csv.DictReader(f) if r.get("title")]
-    page = INDEX.read_text(encoding="utf-8")
-    if "<!-- papers:start -->" not in page or "<!-- ld:start -->" not in page:
-        sys.exit("index.html is missing the papers:start / ld:start markers")
-    new = render(page, papers)
-    if args.check:
+    stale = []
+    for name in PAGES:
+        path = ROOT / name
+        page = path.read_text(encoding="utf-8")
+        new = fingerprint_assets(page)
+        if name == "index.html":
+            if "<!-- papers:start -->" not in page or "<!-- ld:start -->" not in page:
+                sys.exit("index.html is missing the papers:start / ld:start markers")
+            new = render(new, papers)
         if new != page:
-            sys.exit("index.html is out of date: run  python3 scripts/build_static.py")
-        print(f"index.html lists all {len(papers)} papers.")
+            stale.append(name)
+            if not args.check:
+                path.write_text(new, encoding="utf-8")
+    if args.check:
+        if stale:
+            sys.exit(f"Out of date: {', '.join(stale)}. Run  python3 scripts/build_static.py")
+        print(f"index.html lists all {len(papers)} papers; asset links are up to date.")
         return
-    if new != page:
-        INDEX.write_text(new, encoding="utf-8")
-    print(f"Wrote the static paper list ({len(papers)} papers) into index.html.")
+    print(f"Wrote the static paper list ({len(papers)} papers) into index.html"
+          + (f"; updated asset links in {', '.join(stale)}." if stale else "."))
 
 
 if __name__ == "__main__":
