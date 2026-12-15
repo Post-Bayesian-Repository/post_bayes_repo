@@ -405,6 +405,10 @@ Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gr
 Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; crossref; arxiv-html
 Duality and Error for Predictively Oriented Inference,A general framework for updating belief distributions,openalex
 Duality and Error for Predictively Oriented Inference,Predictively oriented posteriors,openalex
+Finite-particle bias correction for entropy-regularised mean-field optimisation,Prediction-Centric Uncertainty Quantification via MMD,openalex; arxiv-html
+Finite-particle bias correction for entropy-regularised mean-field optimisation,Predictively oriented posteriors,openalex; arxiv-html
+Finite-particle bias correction for entropy-regularised mean-field optimisation,Markov chain Monte Carlo for predictively oriented posteriors,openalex; arxiv-html
+Finite-particle bias correction for entropy-regularised mean-field optimisation,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,openalex; arxiv-html
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,A general framework for updating belief distributions,openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,"Inconsistency of Bayesian inference for misspecified linear models, and a proposal for repairing it",openalex
 From Bayes' Rule to Bayes Rules: Optimal Information Processing and Axiomatic Foundations Beyond Probability,Principles of Bayesian inference using general divergence criteria,openalex
